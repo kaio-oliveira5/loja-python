@@ -39,7 +39,7 @@ loja-python/
 1. Clone este repositório:
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/kaio-oliveira5/loja-python
 ```
 
 2. Acesse a pasta do projeto:
